@@ -1,0 +1,6 @@
+{
+  "name": "AIOOH",
+  "description": "pDOOH (Programmatic Digital Out-of-Home) outdoor media intelligence platform with 5V access-control based attribution and Dijkstra pedestrian flow simulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
